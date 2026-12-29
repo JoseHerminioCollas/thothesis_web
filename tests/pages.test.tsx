@@ -1,4 +1,4 @@
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, test } from "vitest";
 import Contact from "@/app/contact/page";
 import Privacy from "@/app/privacy/page";
@@ -35,7 +35,7 @@ test("a page's date is the day given, in any time zone", () => {
 
 test("the footer links to every page", () => {
   render(<SiteFooter />);
-  expect(screen.getAllByRole("link").map((a) => a.getAttribute("href"))).toEqual([
+  expect(within(screen.getByRole("navigation")).getAllByRole("link").map((a) => a.getAttribute("href"))).toEqual([
     "/contact",
     "/privacy",
     "/terms",

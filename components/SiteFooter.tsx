@@ -12,11 +12,6 @@ export const footerLinks: FooterLink[] = [
 export function SiteFooter({ links = footerLinks }: { links?: FooterLink[] }) {
   return (
     <footer>
-      <p>Nothing on this site is financial advice.</p>
-      <p>
-        This site sets no cookies and uses no analytics. It is hosted by GitHub,
-        which may log visitors&apos; IP addresses.
-      </p>
       {links.length > 0 && (
         <nav aria-label="Site">
           <ul>
@@ -28,6 +23,10 @@ export function SiteFooter({ links = footerLinks }: { links?: FooterLink[] }) {
           </ul>
         </nav>
       )}
+      <p>
+        © 2026 Goatstone · Design and development by{" "}
+        <a href="https://goatstone.com">Goatstone</a>
+      </p>
     </footer>
   );
 }

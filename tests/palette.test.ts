@@ -23,7 +23,7 @@ test.each([
   ["light", light],
   ["dark", dark],
 ])("%s: text and links can be read on both backgrounds", (_, palette) => {
-  for (const text of ["ink", "muted", "highlight", "highlight-strong", "rising", "falling"])
+  for (const text of ["ink", "muted", "brand", "highlight", "highlight-strong", "rising", "falling"])
     for (const back of ["background", "surface"])
       expect(contrast(palette[text], palette[back])).toBeGreaterThanOrEqual(4.5);
 });
@@ -31,7 +31,15 @@ test.each([
 test.each([
   ["light", light],
   ["dark", dark],
-])("%s: only highlights and chart colors are not gray", (_, palette) => {
+])("%s: the footer's links can be read", (_, palette) => {
+  for (const text of ["ink", "highlight-strong"])
+    expect(contrast(palette[text], palette.footer)).toBeGreaterThanOrEqual(4.5);
+});
+
+test.each([
+  ["light", light],
+  ["dark", dark],
+])("%s: only the name, highlights and chart colors are not gray", (_, palette) => {
   for (const [name, hex] of Object.entries(palette))
-    if (!/^(highlight|rising|falling)/.test(name)) expect(hex).toMatch(/^#(..)\1\1$/);
+    if (!/^(brand|highlight|rising|falling)/.test(name)) expect(hex).toMatch(/^#(..)\1\1$/);
 });

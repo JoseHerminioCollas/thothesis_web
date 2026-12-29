@@ -49,10 +49,11 @@ export default function Terms() {
 
       <h2>Content</h2>
       <p>
-        The text, design and original graphics on this site belong to Jose
-        Collas unless we say otherwise. You may link to the site and quote
-        short parts of it with credit. Market data and software from others
-        belong to their owners and have their own terms.
+        The text, design and original graphics on this site belong to
+        Jose Collas, working as Goatstone, unless we say otherwise. You may
+        link to the site and quote short parts of it with credit. Market data
+        and software from others belong to their owners and have their own
+        terms.
       </p>
 
       <h2>Changes and availability</h2>

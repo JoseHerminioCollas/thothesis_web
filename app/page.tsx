@@ -1,10 +1,18 @@
 export default function Home() {
   return (
-    <main>
-      <h1>Understand the market. Discover the connections.</h1>
-      <p className="lead">THOTHESIS is building crypto market intelligence through interactive data visualization. The site is on its way.</p>
-      <figure>
-        <svg viewBox="0 0 640 170" role="img" aria-label="Decorative drawing of a candlestick chart" fill="none" stroke="currentColor" strokeWidth="2">
+    <main className="chart-page">
+      <h1 className="visually-hidden">
+        THOTHESIS: crypto market intelligence, visualized
+      </h1>
+      <figure aria-labelledby="chart-title">
+        <div className="chart-head">
+          <h2 id="chart-title">Bitcoin daily price (sample)</h2>
+          <p>
+            Each candle is one day. Green and hollow: the price rose. Red and
+            filled: it fell. The thin lines reach the day&apos;s high and low.
+          </p>
+        </div>
+        <svg viewBox="0 0 640 170" preserveAspectRatio="none" role="img" aria-label="Decorative drawing of a candlestick chart" fill="none" stroke="currentColor" strokeWidth="2">
           <path className="guides" d="M0 34H640M0 68H640M0 102H640M0 136H640" />
           <g className="rising" stroke="currentColor">
             <path d="M26 96V104M26 120V126" /><rect x="15" y="104" width="22" height="16" />
@@ -52,20 +60,6 @@ export default function Home() {
         </svg>
         <figcaption>Illustration only, not market data.</figcaption>
       </figure>
-      <div className="columns">
-        <section>
-          <h2>What this will be</h2>
-          <p>A place to explore crypto markets through charts you can interact with, made to help you see what the data shows and how it connects.</p>
-        </section>
-        <section>
-          <h2>What comes first</h2>
-          <p>One chart, done clearly: a candlestick view of Bitcoin&apos;s daily price and trading volume, updated weekly, with its source and last update always shown.</p>
-        </section>
-        <section>
-          <h2>The name</h2>
-          <p>THOTHESIS joins Thoth, the Egyptian god of writing, measurement and knowledge, with <em>noesis</em>, the Greek word for understanding.</p>
-        </section>
-      </div>
     </main>
   );
 }
