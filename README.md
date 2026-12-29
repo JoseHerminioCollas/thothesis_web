@@ -26,7 +26,8 @@ npm run typecheck
 
 ## Publish it
 
-Open a pull request to `main` from a fork. The checks above run on it. Merging it publishes the site.
+1. Push to your fork. The checks above run there, on every branch, and nothing is published.
+2. When they pass, push to `main` here, or open a pull request. The checks run again, and the site is published from `main` only if they pass.
 
 - GitHub Pages must be set to publish from **GitHub Actions** (Settings > Pages > Source), not from a branch.
 - The site is static: features that need a server fail the build.
