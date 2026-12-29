@@ -6,7 +6,10 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://thothesis.xyz"),
-  title: "THOTHESIS: crypto market intelligence, visualized",
+  title: {
+    default: "THOTHESIS: crypto market intelligence, visualized",
+    template: "%s | THOTHESIS",
+  },
   description:
     "THOTHESIS is building interactive charts that help people explore and understand crypto markets. Coming soon.",
   openGraph: {
